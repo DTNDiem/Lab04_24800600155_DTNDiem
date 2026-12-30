@@ -1,18 +1,16 @@
 ﻿
-namespace Bao1_QuanLySinhVien_CSDL
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace Bai01_QuanLySinhVien_CSDL
 {
     partial class FormThemKhoa
     {
         private System.ComponentModel.IContainer components = null;
 
-        private System.Windows.Forms.Label lblTenKhoa;
-        private System.Windows.Forms.TextBox txtTenKhoa;
-        private System.Windows.Forms.Button btnLuu;
-        private System.Windows.Forms.Button btnHuy;
-
         protected override void Dispose(bool disposing)
         {
-            if (disposing && components != null)
+            if (disposing && (components != null))
                 components.Dispose();
 
             base.Dispose(disposing);
@@ -20,63 +18,105 @@ namespace Bao1_QuanLySinhVien_CSDL
 
         private void InitializeComponent()
         {
-            this.lblTenKhoa = new System.Windows.Forms.Label();
-            this.txtTenKhoa = new System.Windows.Forms.TextBox();
-            this.btnLuu = new System.Windows.Forms.Button();
-            this.btnHuy = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblTieuDe = new Label();
+            lblTenKhoa = new Label();
+            txtTenKhoa = new TextBox();
+            btnLuu = new Button();
+            btnHuy = new Button();
 
-            // lblTenKhoa
-            this.lblTenKhoa.AutoSize = true;
-            this.lblTenKhoa.Location = new System.Drawing.Point(25, 30);
-            this.lblTenKhoa.Name = "lblTenKhoa";
-            this.lblTenKhoa.Size = new System.Drawing.Size(65, 15);
-            this.lblTenKhoa.Text = "Tên khoa:";
+            SuspendLayout();
 
-            // txtTenKhoa
-            this.txtTenKhoa.Location = new System.Drawing.Point(25, 60);
-            this.txtTenKhoa.Name = "txtTenKhoa";
-            this.txtTenKhoa.Size = new System.Drawing.Size(300, 23);
-
-            // btnLuu
-            this.btnLuu.BackColor = System.Drawing.Color.SeaGreen;
-            this.btnLuu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLuu.ForeColor = System.Drawing.Color.White;
-            this.btnLuu.Location = new System.Drawing.Point(65, 110);
-            this.btnLuu.Name = "btnLuu";
-            this.btnLuu.Size = new System.Drawing.Size(100, 35);
-            this.btnLuu.Text = "Lưu";
-            this.btnLuu.UseVisualStyleBackColor = false;
-            this.btnLuu.Click += new System.EventHandler(this.btnLuu_Click);
-
-            // btnHuy
-            this.btnHuy.BackColor = System.Drawing.Color.DimGray;
-            this.btnHuy.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnHuy.ForeColor = System.Drawing.Color.White;
-            this.btnHuy.Location = new System.Drawing.Point(185, 110);
-            this.btnHuy.Name = "btnHuy";
-            this.btnHuy.Size = new System.Drawing.Size(100, 35);
-            this.btnHuy.Text = "Hủy";
-            this.btnHuy.UseVisualStyleBackColor = false;
-            this.btnHuy.Click += new System.EventHandler(this.btnHuy_Click);
-
+            // 
             // FormThemKhoa
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(350, 180);
-            this.Controls.Add(this.lblTenKhoa);
-            this.Controls.Add(this.txtTenKhoa);
-            this.Controls.Add(this.btnLuu);
-            this.Controls.Add(this.btnHuy);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "FormThemKhoa";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Thêm khoa";
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.White;
+            ClientSize = new Size(400, 180);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            StartPosition = FormStartPosition.CenterParent;
+            Text = "Thêm Khoa";
 
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            // 
+            // lblTieuDe
+            // 
+            lblTieuDe.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblTieuDe.ForeColor = Color.FromArgb(25, 75, 140);
+            lblTieuDe.Location = new Point(10, 12);
+            lblTieuDe.Name = "lblTieuDe";
+            lblTieuDe.Size = new Size(380, 30);
+            lblTieuDe.TabIndex = 0;
+            lblTieuDe.Text = "THÊM KHOA MỚI";
+            lblTieuDe.TextAlign = ContentAlignment.MiddleCenter;
+
+            // 
+            // lblTenKhoa
+            // 
+            lblTenKhoa.Location = new Point(25, 60);
+            lblTenKhoa.Name = "lblTenKhoa";
+            lblTenKhoa.Size = new Size(350, 22);
+            lblTenKhoa.TabIndex = 1;
+            lblTenKhoa.Text = "Tên khoa:";
+
+            // 
+            // txtTenKhoa
+            // 
+            txtTenKhoa.Font = new Font("Segoe UI", 10F);
+            txtTenKhoa.Location = new Point(25, 84);
+            txtTenKhoa.Name = "txtTenKhoa";
+            txtTenKhoa.Size = new Size(350, 30);
+            txtTenKhoa.TabIndex = 2;
+
+            // 
+            // btnLuu
+            // 
+            btnLuu.BackColor = Color.FromArgb(25, 135, 84);
+            btnLuu.FlatStyle = FlatStyle.Flat;
+            btnLuu.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnLuu.ForeColor = Color.White;
+            btnLuu.Location = new Point(190, 127);
+            btnLuu.Name = "btnLuu";
+            btnLuu.Size = new Size(85, 32);
+            btnLuu.TabIndex = 3;
+            btnLuu.Text = "Lưu";
+            btnLuu.UseVisualStyleBackColor = false;
+
+            // 
+            // btnHuy
+            // 
+            btnHuy.BackColor = Color.FromArgb(108, 117, 125);
+            btnHuy.FlatStyle = FlatStyle.Flat;
+            btnHuy.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnHuy.ForeColor = Color.White;
+            btnHuy.Location = new Point(285, 127);
+            btnHuy.Name = "btnHuy";
+            btnHuy.Size = new Size(90, 32);
+            btnHuy.TabIndex = 4;
+            btnHuy.Text = "Hủy";
+            btnHuy.UseVisualStyleBackColor = false;
+
+            // 
+            // FormThemKhoa.Controls
+            // 
+            Controls.Add(lblTieuDe);
+            Controls.Add(lblTenKhoa);
+            Controls.Add(txtTenKhoa);
+            Controls.Add(btnLuu);
+            Controls.Add(btnHuy);
+
+            AcceptButton = btnLuu;
+            CancelButton = btnHuy;
+
+            ResumeLayout(false);
+            PerformLayout();
         }
+
+        private Label lblTieuDe;
+        private Label lblTenKhoa;
+        private TextBox txtTenKhoa;
+        private Button btnLuu;
+        private Button btnHuy;
     }
 }

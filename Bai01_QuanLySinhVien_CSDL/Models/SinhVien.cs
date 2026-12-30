@@ -6,6 +6,7 @@ namespace Bao1_QuanLySinhVien_CSDL.Models
 {
     public class SinhVien
     {
+        [Browsable(false)]
         public int Id { get; set; }
 
         [DisplayName("Mã SV")]
@@ -20,12 +21,13 @@ namespace Bao1_QuanLySinhVien_CSDL.Models
         [DisplayName("Giới tính")]
         public string GioiTinh { get; set; } = "";
 
-        [DisplayName("Điểm TB")]
-        public double? DiemTB { get; set; }
-
         [Browsable(false)]
         public int KhoaId { get; set; }
 
+        [DisplayName("Tên khoa")]
         public Khoa? Khoa { get; set; }
+
+        [DisplayName("Điểm TB")]
+        public double? DiemTB { get; set; }
     }
 }

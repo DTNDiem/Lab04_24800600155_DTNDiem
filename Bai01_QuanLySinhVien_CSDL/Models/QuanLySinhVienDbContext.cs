@@ -14,7 +14,7 @@ namespace Bao1_QuanLySinhVien_CSDL.Models
             if (!optionsBuilder.IsConfigured)
             {
                 optionsBuilder.UseSqlServer(
-                    @"Server=E04S0608\SQLEXPRESS;Database=QuanLySinhVienDB;Trusted_Connection=True;TrustServerCertificate=True");
+                    @"Server=localhost\SQLEXPRESS;Database=QuanLySinhVienDB;Trusted_Connection=True;TrustServerCertificate=True");
             }
         }
     }
